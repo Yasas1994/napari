@@ -658,7 +658,7 @@ torch==2.12.0
     #   trackastra
 torchvision==0.27.0
     # via trackastra
-tornado==6.5.5
+tornado==6.5.7
     # via
     #   distributed
     #   ipykernel
