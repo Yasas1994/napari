@@ -539,7 +539,7 @@ toolz==1.1.0
     #   partd
 torch==2.12.0
     # via napari (pyproject.toml:testing-extra)
-tornado==6.5.5
+tornado==6.5.7
     # via
     #   ipykernel
     #   jupyter-client
