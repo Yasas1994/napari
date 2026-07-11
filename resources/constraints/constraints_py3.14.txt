@@ -311,7 +311,7 @@ pint==0.25.3
     # via
     #   napari (pyproject.toml)
     #   napari-metadata
-pip==26.1.1
+pip==26.1.2
     # via napari-plugin-manager
 platformdirs==4.9.6
     # via
