@@ -831,7 +831,7 @@ seedir==0.5.1
     # via napari (pyproject.toml:docs)
 semver==3.0.4
     # via bioio
-setuptools==81.0.0
+setuptools==83.0.0
     # via torch
 shellingham==1.5.4
     # via typer
